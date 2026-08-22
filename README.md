@@ -1,2 +1,6 @@
-# Step_semester_3
-STEP Semester 3 - Java Problems and Solutions Repository
+# STEP Semester 3 - Java Problems Repository
+
+## Semester Progress Log
+
+---
+
